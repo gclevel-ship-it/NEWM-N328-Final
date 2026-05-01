@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Performance Dashboard</title>
+  <a href="documentation.html" class="doc-button">View Documentation</a>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+  <h1>Car Performance Dashboard</h1>
+
+  <div class="main-layout">
+
+    <section class="card speedometer-card">
+        <h2>0–100 km/h | 0–62 mph Simulation</h2>
+
+        <svg id="speedometer" width="400" height="260"></svg>
+
+        <h3 id="timer">0.00s</h3>
+
+        <label>Select Primary Car</label>
+        <input id="primarySearch" placeholder="Search primary car...">
+        <select id="primaryCar"></select>
+
+
+        <button id="launchBtn">Launch</button>
+    </section>
+
+    <section class="card race-card">
+        <h2 id="raceTitle">Car vs Car Race</h2>
+
+        <svg id="raceChart" width="500" height="260"></svg>
+
+        <div class="race-controls">
+            <label>Primary Car</label>
+            <input id="racePrimarySearch" placeholder="Search primary car...">
+            <select id="racePrimaryCar"></select>
+
+            <label>Opponent Car</label>
+            <input id="opponentSearch" placeholder="Search opponent car...">
+            <select id="opponentCar"></select>
+         </div>
+
+        <button id="raceBtn">Start Race</button>
+    </section>
+
+  </div>
+
+  <section class="card comparison-card">
+    <h2>Vehicle Performance Comparison</h2>
+
+    <svg id="comparisonChart" viewBox="0 0 900 430" preserveAspectRatio="xMidYMid meet"></svg>
+
+    <div class="comparison-controls">
+      <label>Comparison Car 1</label>
+      <input id="compareSearch1" placeholder = "Search comparison Car...">
+
+      <span></span>
+      <select id="compareCar1"></select>
+
+      <label>Comparison Car 2</label>
+      <input id="compareSearch2" placeholder = "Search comparison Car...">
+
+      <span></span>
+      <select id="compareCar2"></select>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

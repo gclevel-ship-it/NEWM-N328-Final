@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Documentation | Car Performance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Car Performance Dashboard Documentation</h1>
+
+  <a href="index.html" class="doc-button">Back to Dashboard</a>
+
+  <section class="card doc-section">
+    <h2>Project Overview</h2>
+    <p>
+      This project is an interactive D3.js car performance dashboard. The dashboard uses a cleaned Kaggle vehicle dataset 
+      called 'Cars Datasets (2025)' by Abdul Malik, which contains features like company, car name, horsepower, torque, top speed,
+      0–100 km/h performance, and price. The goal was to turn this static vehicle specification data into live visualizations 
+      through animation, user selection, comparison, and simulation.
+    </p>
+  </section>
+
+  <section class="card doc-section">
+    <h2>Design Process</h2>
+    <p>
+      My first idea was to create a live line chart showing acceleration over time. However, because the dataset didn't include 
+      acceleration rate or transmission gearing, there was only included final 0–100 km/h times rather than second-by-second speed data, 
+      a line chart would have been mostly artificial and linear. I changed the design to focus on three visuals that better fit the 
+      dataset and are car related: a speedometer simulation, a two-car race, and a normalized comparison chart.
+    </p>
+
+    <p>
+      Early sketches focused on placing the speedometer and race side-by-side, with the comparison chart underneath. This layout
+      was chosen because the speedometer and race are both live simulations, while the comparison chart provides broader analytical context.
+    </p>
+
+    <p><strong>Sketch / planning image:</strong></p>
+    <img src="images/IMG_0549.jpeg" alt="Early dashboard sketch" class="doc-image">
+  </section>
+
+    <section class="card doc-section">
+        <h2>Rationale for Design Choices</h2>
+
+        <p>
+            The design of this dashboard was guided by the structure of the dataset. Since the data did not contain
+            continuous time-series acceleration data, I avoided line charts and instead focused on visualizations
+            that could represent final performance values in a more intuitive way.
+        </p>
+
+        <p>
+            The speedometer was chosen to represent 0–100 km/h acceleration because it provides a familiar,
+            real-world metaphor. The animation helps to make the value feel dynamic instead of static.
+        </p>
+
+        <p>
+            The race visualization allows direct comparison between two cars. Instead of comparing numbers,
+            users can visually see which car reaches 100 km/h first, making performance differences clearer.
+        </p>
+
+        <p>
+            The comparison chart uses normalization because each metric has different units. This allows horsepower,
+            torque, price, and speed to be compared on the same scale.
+        </p>
+
+        <p><strong>Initial Challenges / Design Notes:</strong></p>
+
+        <img src="images/IMG_0550.jpeg" alt="Initial design notes and challenges" class="doc-image">
+
+        <p>
+            Early in the design process, I noted several challenges and ideas:
+        </p>
+
+        <ul>
+            <li>Line charts were not suitable due to lack of time-series data</li>
+            <li>Needed a way to simulate motion using only final acceleration values</li>
+            <li>Wanted multiple linked visualizations (selection affects all views)</li>
+            <li>Considered adding more cars but limited to keep clarity</li>
+            <li>Planned improvements like smoother animation and better icons</li>
+        </ul>
+
+        <p>
+             Notes helped guide the final structure of the dashboard.
+        </p>
+    </section>
+
+  <section class="card doc-section">
+    <h2>Findings From the Visualization</h2>
+
+    <p>
+      The dashboard helped reveal that a car with strong horsepower does not always dominate every category. For example, the
+      comparison chart can show that a high-performance sports car may score very high in horsepower, torque, top speed, and
+      acceleration, while a Toyota Corolla scores much lower in performance but also much lower in price.
+    </p>
+
+    <p>
+      The race visualization also makes 0–100 km/h differences easier to interpret. A difference of only a few seconds may not
+      sound large in a table, but during the animated race it becomes visually obvious which car reaches 100 km/h first.
+    </p>
+
+  </section>
+
+  <section class="card doc-section">
+    <h2>Technologies Used</h2>
+    <p>
+      This project uses HTML for structure, CSS for layout and theme styling, JavaScript for interaction, and D3.js for drawing
+      and updating the visualizations. The dataset was cleaned before being loaded into the website so numeric values could be used
+      for animation and chart scaling.
+    </p>
+  </section>
+
+  <section class="card doc-section">
+    <h2>Project Demonstration Video</h2>
+
+    <p>
+        The following video demonstrates the functionality of the dashboard, including
+        the speedometer simulation, race visualization, and comparison chart.
+    </p>
+
+    <div class="video-container">
+        <iframe
+        src="https://www.youtube.com/embed/s4rMeMAJx-E"
+        title="Car Dashboard Demo"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+        </iframe>
+    </div>
+    </section>
+</body>
+</html>

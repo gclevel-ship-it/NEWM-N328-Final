@@ -1,0 +1,201 @@
+:root {
+  --bg: #111111;
+  --card: #1a1a1a;
+  --primary: #e10600;   /* Ferrari red */
+  --secondary: #ffcc00; /* yellow */
+  --accent: #ff6a00;    /* orange */
+  --text-main: #ffffff;
+  --text-muted:#aaaaaa; 
+}
+
+.doc-button {
+  display: inline-block;
+  margin: 0 auto 24px auto;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #e10600, #ff6a00);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.doc-button:hover {
+  transform: scale(1.05);
+}
+
+.doc-section {
+  margin: 20px auto;
+  max-width: 1000px;
+  align-items: flex-start;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.doc-section h2 {
+  align-self: center;
+}
+
+.doc-image {
+  width: 100%;
+  max-width: 850px;
+  border: 2px solid #ff6a00;
+  border-radius: 12px;
+  display: block;
+  margin: 16px auto;
+  box-shadow: 0 0 12px rgba(255, 106, 0, 0.4);
+}
+
+.doc-section {
+  color: #ffffff;
+}
+
+.doc-section p {
+  color: #dddddd;
+}
+
+.doc-section h2 {
+  color: #ffcc00;
+}
+
+.doc-section strong {
+  color: #ff6a00;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  box-shadow: 0 0 12px rgba(0,0,0,0.5);
+}
+
+h1 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: var(--secondary);
+}
+
+select,
+input {
+  background: #222;
+  color: white;
+  border: 1px solid var(--border);
+  padding: 6px;
+  border-radius: 6px;
+}
+
+button {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+}
+
+#speedometer,
+#raceChart {
+    display: block;
+    margin: 0 auto;
+}
+
+.speedometer-card,
+.race-card {
+    align-items: center;
+}
+
+select,
+input,
+button {
+    margin-top: 10px;
+    display: block;
+}
+
+label,
+#timer,
+.comparison-card text,
+.comparison-controls label {
+  color: white;
+}
+
+#timer {
+  color: #ff6a00;
+}
+
+.speedometer-card label,
+.race-controls label,
+.comparison-controls label {
+  color: #ffcc00;
+}
+
+.comparison-card {
+    margin-top: 24px;
+}
+
+.comparison-controls {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 10px 16px;
+  max-width: 900px;
+  margin-top: 16px;
+  align-items: center;
+}
+
+.comparison-controls label {
+  font-weight: bold;
+}
+
+.comparison-controls input,
+.comparison-controls select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#comparisonChart {
+    width: 100%;
+    max-width: 100%;
+    height: 430px;
+    display: block;
+}
+
+.race-controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  max-width: 520px;
+}
+
+.race-controls label {
+  font-weight: bold;
+}
